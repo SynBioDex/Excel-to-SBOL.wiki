@@ -1,0 +1,1 @@
+Excel-to-SBOL can be installed using `pip install excel2sbol` which pulls the excel2sbol package from [PyPi](https://pypi.org/project/excel2sbol/).
