@@ -1,8 +1,9 @@
-# Excel2SBOL: Installation & Use
+# Excel2SBOL
+## Installation & Use
 1. [Basic Installation and Cloning from GitHub](https://github.com/SynBioDex/Excel-to-SBOL#installation)
 2. [Using Excel2SBOL in a project](https://github.com/SynBioDex/Excel-to-SBOL/wiki/2.-Using-Excel2SBOL-in-a-Project)
 
-# Excel2SBOL: For Developers
+## For Developers
 3. [Contributing to Excel2SBOL](https://github.com/SynBioDex/Excel-to-SBOL/wiki/3.-Contributing-to-Excel2SBOL)
 4. [Excel2SBOL Module and Repository Architecture](https://github.com/SynBioDex/Excel-to-SBOL/wiki/4.-Excel2SBOL-Module-and-Repository-Architecture)
 5. [Publishing Excel2SBOL](https://github.com/SynBioDex/Excel-to-SBOL#publishing)
