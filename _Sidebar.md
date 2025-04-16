@@ -7,3 +7,4 @@
 3. [Contributing to Excel2SBOL](https://github.com/SynBioDex/Excel-to-SBOL/wiki/3.-Contributing-to-Excel2SBOL)
 4. [Excel2SBOL Module and Repository Architecture](https://github.com/SynBioDex/Excel-to-SBOL/wiki/4.-Excel2SBOL-Module-and-Repository-Architecture)
 5. [Publishing Excel2SBOL](https://github.com/SynBioDex/Excel-to-SBOL#publishing)
+6. [Main Functions](https://github.com/SynBioDex/Excel-to-SBOL/wiki/5.-Main-Functions)
