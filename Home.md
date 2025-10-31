@@ -1,6 +1,6 @@
 Welcome to the Excel-to-SBOL wiki!
 
-**Excel-to-SBOL** is an open source python library providing conversion from [Excel Templates](https://github.com/SynBioDex/Excel-to-SBOL/tree/master/excel2sbol/resources/templates) to [SBOL](https://sbolstandard.org/) documents.
+**Excel-to-SBOL** is an open source python library providing conversion from [Excel Templates](https://github.com/SynBioDex/Excel-to-SBOL/tree/master/resources/templates) to [SBOL](https://sbolstandard.org/) documents.
 
 # Installation & Use
 1. [Basic Installation and Cloning from GitHub](https://github.com/SynBioDex/Excel-to-SBOL#installation)
